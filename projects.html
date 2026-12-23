@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Priyanshu Lohar</title>
+  <meta name="description" content="Freelance client websites and personal AI/full-stack projects by Priyanshu Lohar, featuring real screenshots, live website links, and GitHub repositories." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page-title="Projects">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--one" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--two" aria-hidden="true"></div>
+  <canvas id="motion-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-transition" aria-hidden="true">
+    <span class="page-transition__label">Opening</span>
+    <span class="page-transition__title">Projects</span>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="brand" data-transition="Home">
+        <img class="brand__avatar" src="assets/images/priyanshu-lohar.jpg" alt="Priyanshu Lohar" />
+        <span class="brand__text">Priyanshu<span>.dev</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-transition="Home">Home</a>
+        <a href="about.html" class="nav-link" data-transition="About">About</a>
+        <a href="experience.html" class="nav-link" data-transition="Experience">Experience</a>
+        <a href="projects.html" class="nav-link is-active" data-transition="Projects">Projects</a>
+        <a href="skills.html" class="nav-link" data-transition="Skills">Skills</a>
+        <a href="contact.html" class="nav-link" data-transition="Contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="nav-cta" data-transition="Contact">Let's Talk</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer__links">
+      <a href="index.html" class="mobile-drawer__link" data-transition="Home">Home <span>01</span></a>
+      <a href="about.html" class="mobile-drawer__link" data-transition="About">About <span>02</span></a>
+      <a href="experience.html" class="mobile-drawer__link" data-transition="Experience">Experience <span>03</span></a>
+      <a href="projects.html" class="mobile-drawer__link is-active" data-transition="Projects">Projects <span>04</span></a>
+      <a href="skills.html" class="mobile-drawer__link" data-transition="Skills">Skills <span>05</span></a>
+      <a href="contact.html" class="mobile-drawer__link" data-transition="Contact">Contact <span>06</span></a>
+    </div>
+    <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);">
+      Ahmedabad / Rajasthan, India · Open to Remote
+    </p>
+  </div>
+
+  <main>
+    <div class="container">
+      <header class="page-header">
+        <h1 class="page-header__title reveal" style="margin-top:0;--delay:80ms;">
+          <span class="highlight-text">Freelance Websites</span> &amp; Personal AI Projects.
+        </h1>
+        <p class="page-header__lead reveal" style="--delay:150ms;">
+          Clearly separated into <strong>Freelance Client Websites</strong> delivered for real businesses and <strong>Personal &amp; AI Projects</strong> built to explore Generative AI, automation, and full-stack engineering. Click any card for the full case study, image gallery, and live links.
+        </p>
+      </header>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar reveal" style="--delay:180ms;" role="tablist" aria-label="Filter projects">
+        <button class="filter-btn is-active" type="button" data-filter="all">All Projects (7)</button>
+        <button class="filter-btn" type="button" data-filter="freelance">Freelance (2)</button>
+        <button class="filter-btn" type="button" data-filter="personal">Personal (5)</button>
+        <button class="filter-btn" type="button" data-filter="ai">AI &amp; Agents (3)</button>
+        <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack (1)</button>
+        <button class="filter-btn" type="button" data-filter="design">UI/UX Design (1)</button>
+      </div>
+
+      <!-- ====================================================
+           SECTION 1: FREELANCE CLIENT WEBSITES
+           ==================================================== -->
+      <section class="section--tight" data-project-section="freelance">
+        <div class="section-head reveal" style="margin-bottom:24px;">
+          <div>
+            <span class="section-index">01 / FREELANCE CLIENT WEBSITES</span>
+            <h2 class="section-title">Live Websites Built for Clients</h2>
+          </div>
+          <span class="tag tag--live">2 Live Client Deliveries</span>
+        </div>
+
+        <div class="grid-2">
+          <!-- Leostar Metals -->
+          <article class="card card--green project-card reveal" data-tilt data-group="freelance" data-category="freelance" data-project-id="leostar-metals" style="--delay:60ms;">
+            <div class="project-card__media">
+              <img src="assets/images/leostar-hero.jpg" alt="Leostar Metals global oilfield tubulars and metals trading website preview" />
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+              <span class="tag tag--live">Live Client Website</span>
+              <span class="tag tag--yellow">Freelance · B2B</span>
+            </div>
+            <h3 class="project-card__title">Leostar Metals — Global Trading Website</h3>
+            <p class="project-card__summary">
+              Designed and developed the corporate B2B website for Leostar Metals, showcasing oilfield tubulars, OCTG &amp; drill pipes, line/specialty pipe, piling &amp; structural steel, and global recycling across four divisions under one trading desk.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px;">
+              <a href="https://leostarmetals.com/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="padding:9px 18px;font-size:0.84rem;">
+                Visit leostarmetals.com ↗
+              </a>
+            </div>
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag tag--green">Website Development</span>
+                <span class="tag">Responsive UI/UX</span>
+                <span class="tag">B2B Corporate</span>
+              </div>
+              <span class="project-card__cta">Case Study →</span>
+            </div>
+          </article>
+
+          <!-- Matkotech -->
+          <article class="card card--yellow project-card reveal" data-tilt data-group="freelance" data-category="freelance" data-project-id="matkotech" style="--delay:120ms;">
+            <div class="project-card__media">
+              <img src="assets/images/matkotech-preview.jpg" alt="Matkotech engineering hub and product development website preview" />
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+              <span class="tag tag--live">Live Client Website</span>
+              <span class="tag tag--yellow">Freelance · Engineering</span>
+            </div>
+            <h3 class="project-card__title">Matkotech — Engineering Hub Website</h3>
+            <p class="project-card__summary">
+              Built a modern, responsive website for Matkotech, an Ahmedabad-based engineering hub and full-service product development company covering electrical, mechanical, industrial, firmware, software, AI solutions, and contract manufacturing.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px;">
+              <a href="https://matkotech.com/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="padding:9px 18px;font-size:0.84rem;">
+                Visit matkotech.com ↗
+              </a>
+            </div>
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag tag--green">Website Development</span>
+                <span class="tag">Modern Frontend</span>
+                <span class="tag">UI/UX Design</span>
+              </div>
+              <span class="project-card__cta">Case Study →</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           SECTION 2: PERSONAL & AI PROJECTS
+           ==================================================== -->
+      <section class="section" data-project-section="personal">
+        <div class="section-head reveal" style="margin-bottom:24px;">
+          <div>
+            <span class="section-index">02 / PERSONAL &amp; AI PROJECTS</span>
+            <h2 class="section-title">Independent Builds, AI Systems &amp; Product Concepts</h2>
+          </div>
+          <span class="tag tag--green">5 Featured Personal Builds</span>
+        </div>
+
+        <div class="grid-2">
+          <!-- 01 Social Media Growth AI -->
+          <article class="card project-card reveal" data-tilt data-group="personal" data-category="ai" data-project-id="social-media-growth-ai" style="--delay:40ms;">
+            <div class="project-card__media">
+              <img src="assets/images/social-growth-light.png" alt="Social Media Growth AI dashboard screenshot" />
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+              <span class="tag tag--live">Demo — In Production</span>
+              <span class="tag">Personal · AI Product</span>
+            </div>
+            <h3 class="project-card__title">Social Media Growth AI (BrainGrow)</h3>
+            <p class="project-card__summary">
+              AI-powered multi-client social media growth platform combining Python &amp; LangGraph agent workflows, content automation, competitor war rooms, audience intelligence, and a human-in-the-loop review gate before publishing.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
+              <a href="https://brain-growth-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="padding:8px 16px;font-size:0.82rem;">Live Demo ↗</a>
+              <a href="https://github.com/priyanshulohar8233/Social-Media-Growth-AI" target="_blank" rel="noopener noreferrer" class="btn btn--yellow" style="padding:8px 16px;font-size:0.82rem;">GitHub Repo ↗</a>
+            </div>
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag tag--green">Python</span>
+                <span class="tag tag--green">LangGraph</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">React</span>
+              </div>
+              <span class="project-card__cta">Case Study →</span>
+            </div>
+          </article>
+
+          <!-- 02 Restaurant & Cafe Assistant -->
+          <article class="card project-card reveal" data-tilt data-group="personal" data-category="ai" data-project-id="restaurant-cafe-assistant" style="--delay:100ms;">
+            <div class="project-card__media">
+              <img src="assets/images/restaurant-cafe-customer.png" alt="Restaurant and Cafe AI Assistant customer interface screenshot" />
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+              <span class="tag tag--live">Live Demo Available</span>
+              <span class="tag">Personal · Conversational AI</span>
+            </div>
+            <h3 class="project-card__title">AI Assistant for Restaurant &amp; Cafe</h3>
+            <p class="project-card__summary">
+              Dual-sided conversational reservation system where guests describe their seating and timing requests naturally, while staff review, track, and confirm bookings through an organized admin dashboard.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
+              <a href="https://frontend-nu-seven-99.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="padding:8px 16px;font-size:0.82rem;">Live Demo ↗</a>
+            </div>
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag tag--green">Conversational AI</span>
+                <span class="tag">LLM API</span>
+                <span class="tag">React</span>
+              </div>
+              <span class="project-card__cta">Case Study →</span>
+            </div>
+          </article>
+
+          <!-- 03 Email Automation System -->
+          <article class="card project-card reveal" data-tilt data-group="personal" data-category="fullstack" data-project-id="email-automation-system" style="--delay:160ms;">
+            <div class="project-card__media">
+              <img src="assets/images/email-automation-dashboard.png" alt="MailFlow Email Automation System dashboard screenshot" />
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+              <span class="tag tag--live">Live Demo Available</span>
+              <span class="tag">Personal · Full-Stack</span>
+            </div>
+            <h3 class="project-card__title">Email Automation &amp; Tracking System (MailFlow)</h3>
+            <p class="project-card__summary">
+              High-performance outreach, recurring scheduling, and delivery analytics system built with React, Node.js, Express, Python (FastAPI), MongoDB, and SMTP — featuring complete bounce, open, and click tracking.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
+              <a href="https://email-automation-system-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="padding:8px 16px;font-size:0.82rem;">Live Demo ↗</a>
+              <a href="https://github.com/priyanshulohar8233/Email-Automation-System" target="_blank" rel="noopener noreferrer" class="btn btn--yellow" style="padding:8px 16px;font-size:0.82rem;">GitHub Repo ↗</a>
+            </div>
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag tag--green">Node.js</span>
+                <span class="tag tag--green">FastAPI</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">SMTP</span>
+              </div>
+              <span class="project-card__cta">Case Study →</span>
+            </div>
+          </article>
+
+          <!-- 04 Friday Desktop AI Assistant -->
+          <article class="card project-card reveal" data-tilt data-group="personal" data-category="ai" data-project-id="friday-ai-assistant" style="--delay:220ms;">
+            <div class="project-card__media project-card__media--placeholder">
+              <span class="tag tag--yellow" style="width:fit-content;">PERSONAL · GITHUB PROJECT</span>
+              <div class="project-card__modules">
+                <span>Friday Persona Mode</span>
+                <span>Jarvis Persona Mode</span>
+                <span>Voice Interaction</span>
+                <span>Offline + HUD UI</span>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+              <span class="tag tag--yellow">GitHub Repository</span>
+              <span class="tag">Personal · AI Assistant</span>
+            </div>
+            <h3 class="project-card__title">Friday — Dual-Persona Desktop AI Assistant</h3>
+            <p class="project-card__summary">
+              An advanced dual-persona desktop AI assistant featuring switchable Friday and Jarvis modes, voice interaction, offline intelligence capabilities, system control utilities, and a futuristic HUD UI.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
+              <a href="https://github.com/priyanshulohar8233/Friday" target="_blank" rel="noopener noreferrer" class="btn btn--yellow" style="padding:8px 16px;font-size:0.82rem;">GitHub Repo ↗</a>
+            </div>
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag tag--green">JavaScript</span>
+                <span class="tag">Voice AI</span>
+                <span class="tag">HUD UI</span>
+              </div>
+              <span class="project-card__cta">Case Study →</span>
+            </div>
+          </article>
+
+          <!-- 05 Customer Care Portal -->
+          <article class="card project-card reveal" data-tilt data-group="personal" data-category="design" data-project-id="customer-care-portal" style="--delay:260ms; grid-column: span 2;">
+            <div class="grid-2" style="align-items:center;gap:28px;">
+              <div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                  <span class="tag tag--yellow">UI/UX Design</span>
+                  <span class="tag">Personal · Enterprise SaaS</span>
+                </div>
+                <h3 class="project-card__title">Customer Care Portal — Enterprise SaaS</h3>
+                <p class="project-card__summary">
+                  Designed connected user and admin experiences for an enterprise customer operations dashboard covering lead/enquiry CRM, order fulfilment and logistics tracking, customer complaints, and warranty/claims management.
+                </p>
+                <div class="project-card__footer" style="border-top:none;padding-top:6px;">
+                  <div class="tag-list">
+                    <span class="tag tag--green">UI/UX Design</span>
+                    <span class="tag">CRM Workflows</span>
+                    <span class="tag">Admin Dashboard</span>
+                    <span class="tag">Logistics &amp; Claims</span>
+                  </div>
+                  <span class="project-card__cta">Case Study →</span>
+                </div>
+              </div>
+              <div class="project-card__modules" style="margin:0;">
+                <span style="padding:18px;text-align:center;">Lead / Enquiry CRM</span>
+                <span style="padding:18px;text-align:center;">Order Fulfilment</span>
+                <span style="padding:18px;text-align:center;">Logistics Tracking</span>
+                <span style="padding:18px;text-align:center;">Complaints &amp; Claims</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           SECTION 3: MORE PERSONAL PROJECTS FROM GITHUB
+           ==================================================== -->
+      <section class="section">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">03 / MORE PERSONAL REPOS (GITHUB)</span>
+            <h2 class="section-title">Additional Open-Source &amp; Practice Builds</h2>
+          </div>
+          <a href="https://github.com/priyanshulohar8233?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+            View All 13 Repos ↗
+          </a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card repo-card reveal" style="--delay:40ms;">
+            <div class="repo-card__top">
+              <span class="tag tag--green">PHP · MySQL</span>
+            </div>
+            <h3 class="repo-card__title">Delivery Tracking System</h3>
+            <p class="repo-card__desc">Customers place orders via a form and receive an auto-generated unique Order ID and Tracking Token to check real-time delivery status backed by MySQL.</p>
+            <div class="repo-card__links">
+              <a href="https://github.com/priyanshulohar8233/Delivery---Tracking-System" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card repo-card reveal" style="--delay:80ms;">
+            <div class="repo-card__top">
+              <span class="tag tag--green">Node.js · Express</span>
+            </div>
+            <h3 class="repo-card__title">RESTful Book API</h3>
+            <p class="repo-card__desc">Clean Express REST API implementing complete CRUD endpoints (list, fetch single, add, update, delete) with structured JSON request/response handling.</p>
+            <div class="repo-card__links">
+              <a href="https://res-tful-book-api.vercel.app" target="_blank" rel="noopener noreferrer">Live API ↗</a>
+              <a href="https://github.com/priyanshulohar8233/RESTful-Book-API" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card repo-card reveal" style="--delay:120ms;">
+            <div class="repo-card__top">
+              <span class="tag tag--green">PHP · MySQL</span>
+            </div>
+            <h3 class="repo-card__title">Premium Product Website</h3>
+            <p class="repo-card__desc">Secure product catalog powered by prepared SQL statements with responsive frontend storefront sections inspired by modern e-commerce layouts.</p>
+            <div class="repo-card__links">
+              <a href="https://github.com/priyanshulohar8233/Premium-Product-Website" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card repo-card reveal" style="--delay:160ms;">
+            <div class="repo-card__top">
+              <span class="tag tag--yellow">HTML · CSS</span>
+            </div>
+            <h3 class="repo-card__title">TastyBite Food Website</h3>
+            <p class="repo-card__desc">Mobile-friendly responsive food website with hero showcase, specials section, and flexible layouts tuned across desktop and mobile screens.</p>
+            <div class="repo-card__links">
+              <a href="https://tasty-bite-responsive-food-website.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/priyanshulohar8233/TastyBite-Responsive-Food-Website" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card repo-card reveal" style="--delay:200ms;">
+            <div class="repo-card__top">
+              <span class="tag tag--yellow">HTML · CSS</span>
+            </div>
+            <h3 class="repo-card__title">SkyLaunch Landing Page</h3>
+            <p class="repo-card__desc">Clean startup landing page with a blurred sticky header, dynamic hero, and card-based highlights for speed, security, and scalability.</p>
+            <div class="repo-card__links">
+              <a href="https://sky-launch-responsive-website-landi-gamma.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/priyanshulohar8233/Sky-Launch---Responsive-Website-Landing-Page" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card repo-card reveal" style="--delay:240ms;">
+            <div class="repo-card__top">
+              <span class="tag tag--yellow">JavaScript</span>
+            </div>
+            <h3 class="repo-card__title">To-Do List Web App</h3>
+            <p class="repo-card__desc">Sleek single-page task manager built with Vanilla JavaScript, HTML, and CSS to add, complete, and remove daily tasks smoothly.</p>
+            <div class="repo-card__links">
+              <a href="https://build-a-to-do-list-web-app.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/priyanshulohar8233/Build-a-To-Do-List-Web-App" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="next-page-strip reveal">
+        <div>
+          <span class="next-page-strip__label">Next Page · 04</span>
+          <h3 class="next-page-strip__title">Explore my complete technical skillset &amp; tools in detail.</h3>
+        </div>
+        <a href="skills.html" class="btn btn--primary btn--magnetic" data-transition="Skills">
+          Go to Skills <span class="btn__arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Case Study Modal with Dual Image Gallery -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Project case study">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Close modal">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Priyanshu Lohar. Built cleanly with thoughtful motion.</p>
+      <div class="footer-links">
+        <a href="https://github.com/priyanshulohar8233" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/priyanshu-lohar-82b7201a7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:priyanshulohar18@gmail.com">Email</a>
+        <a href="contact.html" data-transition="Contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

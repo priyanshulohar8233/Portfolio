@@ -1,22 +1,379 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090b10" />
-    <meta name="description" content="Priyanshu Lohar builds thoughtful AI applications, agent workflows and full stack products. Explore projects, experience and ways to work together." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Priyanshu Lohar | AI Application Developer" />
-    <meta property="og:description" content="Thoughtful AI applications, agent workflows and full stack products." />
-    <meta name="twitter:card" content="summary" />
-    <title>Priyanshu Lohar — AI Application Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <a class="skip-link" href="#home">Skip to content</a>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanshu Lohar — AI Application Developer &amp; Full-Stack Engineer</title>
+  <meta name="description"
+    content="Simple, clean motion portfolio of Priyanshu Lohar — AI Application Developer building Generative AI workflows, LangGraph agents, and full-stack web products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body data-page-title="Home">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--one" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--two" aria-hidden="true"></div>
+  <canvas id="motion-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-transition" aria-hidden="true">
+    <span class="page-transition__label">Opening</span>
+    <span class="page-transition__title">Home</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="brand" data-transition="Home">
+        <img class="brand__avatar" src="assets/images/priyanshu-lohar.jpg" alt="Priyanshu Lohar" />
+        <span class="brand__text">Priyanshu<span>.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link is-active" data-transition="Home">Home</a>
+        <a href="about.html" class="nav-link" data-transition="About">About</a>
+        <a href="experience.html" class="nav-link" data-transition="Experience">Experience</a>
+        <a href="projects.html" class="nav-link" data-transition="Projects">Projects</a>
+        <a href="skills.html" class="nav-link" data-transition="Skills">Skills</a>
+        <a href="contact.html" class="nav-link" data-transition="Contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="nav-cta" data-transition="Contact">Let's Talk</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer__links">
+      <a href="index.html" class="mobile-drawer__link is-active" data-transition="Home">Home <span>01</span></a>
+      <a href="about.html" class="mobile-drawer__link" data-transition="About">About <span>02</span></a>
+      <a href="experience.html" class="mobile-drawer__link" data-transition="Experience">Experience <span>03</span></a>
+      <a href="projects.html" class="mobile-drawer__link" data-transition="Projects">Projects <span>04</span></a>
+      <a href="skills.html" class="mobile-drawer__link" data-transition="Skills">Skills <span>05</span></a>
+      <a href="contact.html" class="mobile-drawer__link" data-transition="Contact">Contact <span>06</span></a>
+    </div>
+    <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);">
+      Ahmedabad / Rajasthan, India · Open to Remote
+    </p>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="container hero">
+      <div class="hero__content">
+        <div class="reveal" style="--delay:40ms;">
+          <span class="eyebrow eyebrow--green">
+            <span class="eyebrow__dot"></span>
+            Available for AI &amp; Full-Stack Roles · Open to Remote
+          </span>
+        </div>
+
+        <h1 class="display-title reveal" style="margin-top:22px; --delay:100ms;">
+          Hi, I'm Priyanshu<br />
+          I build <span class="highlight-text">thoughtful AI</span><br />
+          &amp; web products.
+        </h1>
+
+        <div class="hero__roles reveal" style="--delay:170ms;">
+          <span style="color:var(--text-muted);">&gt;</span>
+          <span id="role-ticker">AI Application Developer</span>
+          <span class="hero__role-cursor" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero__lead reveal" style="--delay:240ms;">
+          I'm a Computer Science graduate working at the intersection of <strong>Generative AI</strong>,
+          <strong>LangGraph workflow automation</strong>, and <strong>full-stack development</strong>. I design
+          and build practical software - from multi client AI dashboards with human in the loop review to
+          conversational booking systems and automated email platforms.
+        </p>
+
+        <div class="btn-group hero__actions reveal" style="--delay:310ms;">
+          <a href="projects.html" class="btn btn--primary btn--magnetic" data-transition="Projects">
+            Explore All Projects <span class="btn__arrow">→</span>
+          </a>
+          <a href="https://github.com/priyanshulohar8233" target="_blank" rel="noopener noreferrer"
+            class="btn btn--yellow btn--magnetic">
+            GitHub Profile ↗
+          </a>
+          <a href="contact.html" class="btn btn--secondary btn--magnetic" data-transition="Contact">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="hero__meta reveal" style="--delay:380ms;">
+          <div class="hero__meta-item">
+            <strong>13+</strong>
+            <span>Public GitHub Repositories</span>
+          </div>
+          <div class="hero__meta-item">
+            <strong>5 Live</strong>
+            <span>AI, Web &amp; Client Sites</span>
+          </div>
+          <div class="hero__meta-item">
+            <strong>3 Roles</strong>
+            <span>AI, Full-Stack &amp; Web UI/UX</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real Portrait from Old Portfolio -->
+      <div class="portrait-wrap reveal reveal--scale" style="--delay:200ms;">
+        <div class="portrait-card card" data-tilt>
+          <img class="portrait-card__img" src="assets/images/priyanshu-lohar.jpg"
+            alt="Priyanshu Lohar — AI Application Developer" />
+          <div class="portrait-card__caption">
+            <div>
+              <strong>Priyanshu Lohar</strong>
+              <span>AI Solutions Architect · India</span>
+            </div>
+            <span class="tag tag--live">Open to Work</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soft Marquee -->
+    <div class="marquee-wrap" aria-label="Technologies">
+      <div class="marquee-track">
+        <span class="marquee-item">Generative AI</span>
+        <span class="marquee-item">LangGraph</span>
+        <span class="marquee-item">LangChain</span>
+        <span class="marquee-item">Python</span>
+        <span class="marquee-item">FastAPI</span>
+        <span class="marquee-item">React.js</span>
+        <span class="marquee-item">Node.js</span>
+        <span class="marquee-item">MongoDB</span>
+        <span class="marquee-item">Human-in-the-Loop</span>
+        <span class="marquee-item">SMTP Automation</span>
+        <span class="marquee-item">Generative AI</span>
+        <span class="marquee-item">LangGraph</span>
+        <span class="marquee-item">LangChain</span>
+        <span class="marquee-item">Python</span>
+        <span class="marquee-item">FastAPI</span>
+        <span class="marquee-item">React.js</span>
+        <span class="marquee-item">Node.js</span>
+        <span class="marquee-item">MongoDB</span>
+        <span class="marquee-item">Human-in-the-Loop</span>
+        <span class="marquee-item">SMTP Automation</span>
+      </div>
+    </div>
+
+    <!-- What I Bring (Detailed Summary) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">01 / WHAT I DO</span>
+            <h2 class="section-title">Practical engineering from idea to working system.</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--green info-card reveal" data-tilt style="--delay:60ms;">
+            <div class="info-card__icon">01</div>
+            <h3>Generative AI &amp; Agents</h3>
+            <p>
+              I build stateful LLM workflows using <strong>Python</strong>, <strong>LangGraph</strong>, and
+              <strong>LangChain</strong> — integrating OpenAI and Anthropic APIs with prompt engineering and
+              human-in-the-loop review gates so teams stay in control of quality.
+            </p>
+          </article>
+
+          <article class="card card--yellow info-card reveal" data-tilt style="--delay:130ms;">
+            <div class="info-card__icon info-card__icon--yellow">02</div>
+            <h3>Workflow Automation</h3>
+            <p>
+              From scheduled email outreach and delivery token tracking to conversational booking assistants and B2B
+              lead pipelines, I automate repetitive manual tasks using APIs, SMTP, Playwright, and backend schedulers.
+            </p>
+          </article>
+
+          <article class="card info-card reveal" data-tilt style="--delay:200ms;">
+            <div class="info-card__icon">03</div>
+            <h3>Full-Stack Web Craft</h3>
+            <p>
+              I turn backend workflows into clear, responsive web applications and admin dashboards using
+              <strong>React.js</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>FastAPI</strong>,
+              <strong>MongoDB</strong>, <strong>MySQL</strong>, and clean UI/UX architecture.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects with Real Screenshots -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">02 / SELECTED WORK</span>
+            <h2 class="section-title">Featured Projects (With Real Screenshots)</h2>
+          </div>
+          <a href="projects.html" class="btn btn--ghost" data-transition="Projects">
+            View all projects &amp; GitHub repos <span class="btn__arrow">→</span>
+          </a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card reveal" data-tilt data-project-id="social-media-growth-ai"
+            style="--delay:60ms;">
+            <div class="project-card__media">
+              <img src="assets/images/social-growth-light.png" alt="Social Media Growth AI Dashboard" />
+            </div>
+            <span class="tag tag--live" style="width:fit-content;margin-bottom:12px;">In Production</span>
+            <h3 class="project-card__title">Social Media Growth AI</h3>
+            <p class="project-card__summary">
+              Multi-client LangGraph workspace combining AI research, drafting, human review, competitor war rooms,
+              and growth analytics.
+            </p>
+            <div class="project-card__footer">
+              <span class="tag">Python · LangGraph</span>
+              <span class="project-card__cta">Details →</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-tilt data-project-id="restaurant-cafe-assistant"
+            style="--delay:130ms;">
+            <div class="project-card__media">
+              <img src="assets/images/restaurant-cafe-customer.png" alt="Restaurant and Cafe AI Assistant" />
+            </div>
+            <span class="tag tag--live" style="width:fit-content;margin-bottom:12px;">Live Demo</span>
+            <h3 class="project-card__title">Restaurant &amp; Cafe AI Assistant</h3>
+            <p class="project-card__summary">
+              Natural-language guest reservation chat paired with a structured admin dashboard for staff review and
+              booking confirmation.
+            </p>
+            <div class="project-card__footer">
+              <span class="tag">Conversational AI</span>
+              <span class="project-card__cta">Details →</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-tilt data-project-id="email-automation-system"
+            style="--delay:200ms;">
+            <div class="project-card__media">
+              <img src="assets/images/email-automation-dashboard.png" alt="Email Automation System Dashboard" />
+            </div>
+            <span class="tag tag--live" style="width:fit-content;margin-bottom:12px;">Live Demo</span>
+            <h3 class="project-card__title">Email Automation (MailFlow)</h3>
+            <p class="project-card__summary">
+              Full-stack outreach scheduler with Node.js, FastAPI, MongoDB, SMTP dispatch, and open, click, and bounce
+              tracking analytics.
+            </p>
+            <div class="project-card__footer">
+              <span class="tag">React · Node · FastAPI</span>
+              <span class="project-card__cta">Details →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page Directory -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">03 / EXPLORE SECTIONS</span>
+            <h2 class="section-title">Every section has its own dedicated page.</h2>
+          </div>
+        </div>
+
+        <div class="portal-grid">
+          <a href="about.html" class="portal-card reveal" style="--delay:40ms;" data-transition="About">
+            <span class="portal-card__num">01</span>
+            <div>
+              <h3 class="portal-card__title">About</h3>
+              <p class="portal-card__desc">Full story, education, training &amp; mindset.</p>
+            </div>
+            <span class="portal-card__arrow">Read more →</span>
+          </a>
+
+          <a href="experience.html" class="portal-card reveal" style="--delay:90ms;" data-transition="Experience">
+            <span class="portal-card__num">02</span>
+            <div>
+              <h3 class="portal-card__title">Experience</h3>
+              <p class="portal-card__desc">Detailed timeline of all 3 roles &amp; impact.</p>
+            </div>
+            <span class="portal-card__arrow">View timeline →</span>
+          </a>
+
+          <a href="projects.html" class="portal-card reveal" style="--delay:140ms;" data-transition="Projects">
+            <span class="portal-card__num">03</span>
+            <div>
+              <h3 class="portal-card__title">Projects</h3>
+              <p class="portal-card__desc">Screenshots, case studies &amp; GitHub repos.</p>
+            </div>
+            <span class="portal-card__arrow">See builds →</span>
+          </a>
+
+          <a href="skills.html" class="portal-card reveal" style="--delay:190ms;" data-transition="Skills">
+            <span class="portal-card__num">04</span>
+            <div>
+              <h3 class="portal-card__title">Skills</h3>
+              <p class="portal-card__desc">In-depth stack &amp; practical capabilities.</p>
+            </div>
+            <span class="portal-card__arrow">View stack →</span>
+          </a>
+
+          <a href="contact.html" class="portal-card reveal" style="--delay:240ms;" data-transition="Contact">
+            <span class="portal-card__num">05</span>
+            <div>
+              <h3 class="portal-card__title">Contact</h3>
+              <p class="portal-card__desc">Email, phone, LinkedIn, GitHub &amp; form.</p>
+            </div>
+            <span class="portal-card__arrow">Get in touch →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="next-page-strip reveal">
+        <div>
+          <span class="next-page-strip__label">Next Page · 01</span>
+          <h3 class="next-page-strip__title">Read my full background, education &amp; engineering approach.</h3>
+        </div>
+        <a href="about.html" class="btn btn--primary btn--magnetic" data-transition="About">
+          Go to About <span class="btn__arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Close modal">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Priyanshu Lohar. Built cleanly with thoughtful motion.</p>
+      <div class="footer-links">
+        <a href="https://github.com/priyanshulohar8233" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/priyanshu-lohar-82b7201a7" target="_blank"
+          rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:priyanshulohar18@gmail.com">Email</a>
+        <a href="contact.html" data-transition="Contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
 </html>
