@@ -476,25 +476,66 @@
     const form = document.getElementById('contact-form');
     const feedback = document.getElementById('form-feedback');
     if (form && feedback) {
-      form.addEventListener('submit', (e) => {
+      form.addEventListener('submit', async (e) => {
         e.preventDefault();
         const name = form.querySelector('#name').value.trim();
         const email = form.querySelector('#email').value.trim();
         const message = form.querySelector('#message').value.trim();
         if (!name || !email || !message) return;
 
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
         const mailto = `mailto:priyanshulohar18@gmail.com?subject=${encodeURIComponent(
           `Portfolio Inquiry from ${name}`
-        )}&body=${encodeURIComponent(`Hi Priyanshu,\n\n${message}\n\n— ${name} (${email})`)}`;
+        )}&body=${encodeURIComponent(`Hi Priyanshu,\n\n${message}\n\n- ${name} (${email})`)}`;
 
-        feedback.className = 'form-feedback is-success';
-        feedback.innerHTML = `Thanks, <strong>${name}</strong>! Your email draft is ready. <a href="${mailto}" style="text-decoration:underline;font-weight:700;color:var(--green-dark);">Open in your email app →</a>`;
-        showToast('Email draft ready!');
-        form.reset();
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+        }
+        feedback.className = 'form-feedback';
+        feedback.innerHTML = '';
+
+        try {
+          const response = await fetch('https://formsubmit.co/ajax/priyanshulohar18@gmail.com', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              name,
+              email,
+              message,
+              _subject: `Portfolio Inquiry from ${name}`,
+              _template: 'table',
+              _captcha: 'false'
+            })
+          });
+
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || result.success === 'false' || result.success === false) {
+            throw new Error(result.message || 'Unable to send message right now.');
+          }
+
+          feedback.className = 'form-feedback is-success';
+          feedback.innerHTML = `Thanks, <strong>${name.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</strong>! Your message has been sent to <strong>priyanshulohar18@gmail.com</strong>. I'll get back to you soon.`;
+          showToast('Message sent successfully!');
+          form.reset();
+        } catch (err) {
+          feedback.className = 'form-feedback is-error';
+          feedback.innerHTML = `Could not send automatically. Please <a href="${mailto}" style="text-decoration:underline;font-weight:700;color:inherit;">send it via your email app</a> or try again.`;
+          showToast('Could not send message. Please try again.');
+          console.error('Contact form submission failed:', err);
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+          }
+        }
       });
     }
   }
-
   /* ----------------------------------------------------------
      10. MOTION TOGGLE & BOOT
      ---------------------------------------------------------- */

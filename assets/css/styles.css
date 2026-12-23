@@ -1714,6 +1714,19 @@ textarea.form-control {
   color: var(--green-dark);
 }
 
+.form-feedback.is-error {
+  display: block;
+  background: #fff5f4;
+  border: 1px solid rgba(196, 77, 60, 0.35);
+  color: #8f2f24;
+}
+
+.btn[disabled] {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
 /* Toast */
 .toast {
   position: fixed;
